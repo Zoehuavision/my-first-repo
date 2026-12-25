@@ -8,3 +8,4 @@ I'm learning GitHub to make better online catalogs for my customers.
 ## What I'm learning
 - How repositories and README files work
 - How to publish catalog pages with GitHub Pages
+第二次练习
